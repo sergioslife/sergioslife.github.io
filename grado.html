@@ -4,11 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Invitación de Grado | Sergio's Life</title>
+    <meta name="description" content="Invitación oficial al grado de Sergio Andrés Acevedo Mendivelso - Ingeniería en Multimedia y de Sistemas">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Invitación de Grado | Sergio's Life">
+    <meta property="og:description" content="Invitación oficial al grado de Sergio Andrés Acevedo Mendivelso">
+    <meta property="og:image" content="https://sergioslife.github.io/Recursos/logo.png">
+    
     <!-- Google Font: Oswald -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <!-- Tailwind CSS -->
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="Css/Style.css">
+    <!-- Tailwind CSS for additional utilities -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -32,115 +44,141 @@
         }
     </script>
 </head>
-<body class="bg-white text-black font-oswald antialiased selection:bg-[#FDC415] selection:text-black min-h-screen flex flex-col">
+<body class="bg-black text-white font-oswald antialiased min-h-screen flex flex-col">
+
+    <!-- Navigation Header (same as main site) -->
+    <nav class="navigation" role="navigation" aria-label="Navegación principal">
+        <div class="left-menu">
+            <div class="logo">
+                <a href="index.html" aria-label="Sergio's Life - Inicio">
+                    <img src="Recursos/logo.png" alt="Logo Sergio's Life" style="height: 50px; width: auto;">
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="inicio">Inicio</a></li>
+                <li><a href="sobremi.html" class="sobre-mi">Sobre mí</a></li>
+                <li><a href="ilustracion.html" class="ilustracion">Ilustración</a></li>
+                <li><a href="trabajos.html" class="trabajos">Trabajos</a></li>
+            </ul>
+        </div>
+        <ul class="contact-link">
+            <li><a href="contacto.html" class="contacto">Contacto</a></li>
+        </ul>
+    </nav>
 
     <!-- Barra Superior Tricolor -->
-    <div class="w-full h-2.5 flex fixed top-0 left-0 z-50">
+    <div class="w-full h-2.5 flex fixed top-0 left-0 z-50" style="top: 60px;">
         <div class="w-1/3 h-full bg-[#E6135a]"></div>
         <div class="w-1/3 h-full bg-[#69C0AF]"></div>
         <div class="w-1/3 h-full bg-[#FDC415]"></div>
     </div>
 
-    <!-- Header / Navegación Minimalista -->
-    <header class="w-full border-b-2 border-black mt-2.5 bg-white sticky top-2.5 z-40">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-            <!-- Logo Tipográfico -->
-            <a href="#" class="flex items-center gap-2.5 group">
-                <div class="flex gap-1 items-center">
-                    <span class="w-2.5 h-6 bg-[#E6135a] border border-black inline-block transform -skew-x-12 group-hover:translate-y-[-2px] transition-transform"></span>
-                    <span class="w-2.5 h-6 bg-[#69C0AF] border border-black inline-block transform -skew-x-12 group-hover:translate-y-[2px] transition-transform"></span>
-                    <span class="w-2.5 h-6 bg-[#FDC415] border border-black inline-block transform -skew-x-12 group-hover:translate-y-[-2px] transition-transform"></span>
-                </div>
-                <span class="text-2xl font-bold tracking-wider uppercase">SERGIO'S LIFE</span>
-            </a>
-
-            <!-- Enlace rápido al RSVP -->
-            <a href="#rsvp" class="bg-black text-white px-4 py-1.5 text-sm sm:text-base font-medium uppercase tracking-widest rounded-sm hover:bg-[#E6135a] transition-colors border-2 border-black">
-                Confirmar
-            </a>
-        </div>
-    </header>
-
     <!-- Contenido Principal -->
-    <main class="flex-grow">
+    <main class="flex-grow pt-20">
         
         <!-- Sección Hero -->
-        <section class="relative border-b-2 border-black overflow-hidden bg-white">
+        <section class="relative border-b-2 border-white/10 overflow-hidden bg-black">
             <!-- Decoraciones geométricas de fondo sutiles -->
             <div class="hidden sm:block absolute top-10 -left-6 w-20 h-20 border-4 border-[#69C0AF] rotate-12 pointer-events-none"></div>
             <div class="hidden sm:block absolute bottom-8 -right-6 w-24 h-24 bg-[#FDC415]/20 border-4 border-[#E6135a] -rotate-12 pointer-events-none"></div>
 
             <div class="max-w-4xl mx-auto px-4 sm:px-6 py-14 sm:py-20 text-center relative z-10">
                 <!-- Badge -->
-                <div class="inline-flex items-center gap-2 bg-black text-white px-4 py-1.5 text-xs sm:text-sm font-medium tracking-[0.2em] uppercase mb-6 rounded-sm shadow-brutal-sm">
+                <div class="inline-flex items-center gap-2 bg-white text-black px-4 py-1.5 text-xs sm:text-sm font-medium tracking-[0.2em] uppercase mb-6 rounded-sm shadow-brutal-sm">
                     <span class="w-2 h-2 rounded-full bg-[#FDC415]"></span>
                     INVITACIÓN OFICIAL • GRADO
                     <span class="w-2 h-2 rounded-full bg-[#E6135a]"></span>
                 </div>
 
                 <!-- Título Principal -->
-                <h1 class="text-5xl sm:text-7xl md:text-8xl font-bold uppercase leading-[0.95] tracking-tight mb-6">
+                <h1 class="text-5xl sm:text-7xl md:text-8xl font-bold uppercase leading-[0.95] tracking-tight mb-4">
                     ¡ESTÁS INVITADO<br>
                     A MI <span class="relative inline-block px-2">
-                        <span class="relative z-10 text-black">GRADO!</span>
+                        <span class="relative z-10 text-white">GRADO!</span>
                         <span class="absolute bottom-1 sm:bottom-2 left-0 w-full h-4 sm:h-6 bg-[#FDC415] -z-0 transform -skew-x-6"></span>
                     </span>
                 </h1>
 
+                <!-- Nombre y Carrera -->
+                <div class="mb-6">
+                    <h2 class="text-2xl sm:text-4xl font-bold uppercase tracking-wider text-white">
+                        Sergio Andrés Acevedo Mendivelso
+                    </h2>
+                    <p class="text-base sm:text-xl font-semibold uppercase tracking-widest text-[#E6135a] mt-1">
+                        Ingeniería en Multimedia y de Sistemas • Universidad de Boyacá
+                    </p>
+                </div>
+
                 <!-- Mensaje Cálido -->
-                <p class="text-lg sm:text-2xl font-light text-neutral-800 max-w-2xl mx-auto leading-relaxed mb-8">
-                    Después de tanto esfuerzo, noches largas y grandes aprendizajes, llega el momento de celebrar. Quiero compartir esta noche tan especial contigo y brindar juntos por este gran logro en <strong class="font-semibold text-black">PROA</strong>.
+                <p class="text-lg sm:text-2xl font-light text-neutral-300 max-w-2xl mx-auto leading-relaxed mb-8">
+                    Después de tanto esfuerzo, noches largas y grandes aprendizajes, llega el momento de celebrar. Quiero compartir esta noche tan especial contigo y brindar juntos por este gran logro en <strong class="font-semibold text-white">Sergio's Life</strong>.
                 </p>
 
-                <!-- Hora Destacada -->
-                <div class="inline-flex flex-col sm:flex-row items-center gap-3 sm:gap-5 border-2 border-black bg-white px-6 py-3 rounded-md shadow-brutal mb-8">
-                    <div class="flex items-center gap-2 text-[#E6135a]">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                            <circle cx="12" cy="12" r="10"></circle>
-                            <polyline points="12 6 12 12 16 14"></polyline>
-                        </svg>
-                        <span class="text-sm font-semibold tracking-widest uppercase">Hora de Asistencia</span>
+                <!-- Horarios Destacados -->
+                <div class="inline-flex flex-col sm:flex-row items-center gap-4 sm:gap-6 border-2 border-white bg-black/50 px-6 py-4 rounded-md shadow-brutal mb-8">
+                    <div class="flex items-center gap-3">
+                        <div class="flex items-center gap-1.5 text-[#E6135a]">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                                <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+                            </svg>
+                            <span class="text-xs sm:text-sm font-semibold tracking-widest uppercase">Transmisión en Vivo</span>
+                        </div>
+                        <span class="text-2xl sm:text-3xl font-bold tracking-wider">2:45 PM</span>
                     </div>
-                    <span class="hidden sm:inline-block w-0.5 h-6 bg-black"></span>
-                    <span class="text-3xl sm:text-4xl font-bold tracking-wider">7:30 PM</span>
+                    <span class="hidden sm:inline-block w-0.5 h-8 bg-white"></span>
+                    <div class="w-full sm:hidden h-0.5 bg-white"></div>
+                    <div class="flex items-center gap-3">
+                        <div class="flex items-center gap-1.5 text-[#69C0AF]">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            <span class="text-xs sm:text-sm font-semibold tracking-widest uppercase text-white">Cena Presencial</span>
+                        </div>
+                        <span class="text-2xl sm:text-3xl font-bold tracking-wider">7:30 PM</span>
+                    </div>
                 </div>
 
                 <!-- Botones de Acción Hero -->
                 <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
-                    <a href="#rsvp" class="w-full sm:w-auto px-8 py-3.5 bg-[#E6135a] text-white font-semibold text-lg uppercase tracking-widest border-2 border-black rounded-md shadow-brutal hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-brutal-sm transition-all">
+                    <a href="#rsvp" class="w-full sm:w-auto px-8 py-3.5 bg-[#E6135a] text-white font-semibold text-lg uppercase tracking-widest border-2 border-white rounded-md shadow-brutal hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-brutal-sm transition-all">
                         Confirmar Asistencia y Menú
                     </a>
-                    <a href="#detalles" class="w-full sm:w-auto px-8 py-3.5 bg-white text-black font-semibold text-lg uppercase tracking-widest border-2 border-black rounded-md shadow-brutal hover:bg-[#69C0AF] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-brutal-sm transition-all">
-                        Ver Detalles
+                    <a href="https://www.youtube.com/@universidaddeboyaca" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-8 py-3.5 bg-white text-black font-semibold text-lg uppercase tracking-widest border-2 border-white rounded-md shadow-brutal hover:bg-[#FDC415] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-brutal-sm transition-all inline-flex items-center justify-center gap-2">
+                        <svg class="w-5 h-5 text-[#E6135a]" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                        </svg>
+                        Ver en Vivo (2:45 PM)
                     </a>
                 </div>
             </div>
         </section>
 
-        <!-- Sección 1: Detalles del Evento (Triada CMY) -->
-        <section id="detalles" class="max-w-5xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
+        <!-- Sección 1: Detalles del Evento (4 tarjetas) -->
+        <section id="detalles" class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
             <div class="flex items-center gap-4 mb-10">
                 <h2 class="text-3xl sm:text-4xl font-bold uppercase tracking-wider">Detalles del Evento</h2>
-                <div class="flex-grow h-1 bg-black"></div>
+                <div class="flex-grow h-1 bg-white/20"></div>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
                 
-                <!-- Tarjeta 1: HORA (Frambuesa Eléctrica #E6135a) -->
-                <div class="border-2 border-black rounded-md bg-white shadow-brutal flex flex-col justify-between overflow-hidden">
+                <!-- Tarjeta 1: CENA (Frambuesa Eléctrica #E6135a) -->
+                <div class="border-2 border-white rounded-md bg-black shadow-brutal flex flex-col justify-between overflow-hidden">
                     <div>
-                        <div class="bg-[#E6135a] text-white px-5 py-3 border-b-2 border-black flex items-center justify-between">
-                            <span class="font-bold tracking-widest uppercase text-lg">01 / Hora</span>
+                        <div class="bg-[#E6135a] text-white px-5 py-3 border-b-2 border-white flex items-center justify-between">
+                            <span class="font-bold tracking-widest uppercase text-lg">01 / Cena</span>
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                 <circle cx="12" cy="12" r="10"></circle>
                                 <polyline points="12 6 12 12 16 14"></polyline>
                             </svg>
                         </div>
                         <div class="p-6">
-                            <p class="text-sm font-medium uppercase tracking-widest text-neutral-500 mb-1">Puntualidad</p>
-                            <h3 class="text-3xl font-bold uppercase tracking-wide mb-3">ASISTENCIA:<br>7:30 PM</h3>
-                            <p class="text-base font-light text-neutral-700 leading-relaxed">
-                                Te esperamos puntualmente para comenzar la cena de celebración y disfrutar cada momento juntos.
+                            <p class="text-sm font-medium uppercase tracking-widest text-neutral-400 mb-1">Presencial</p>
+                            <h3 class="text-3xl font-bold uppercase tracking-wide mb-3">7:30 PM</h3>
+                            <p class="text-base font-light text-neutral-300 leading-relaxed">
+                                Te esperamos puntualmente para la cena de celebración y disfrutar cada momento juntos.
                             </p>
                         </div>
                     </div>
@@ -152,9 +190,9 @@
                 </div>
 
                 <!-- Tarjeta 2: LUGAR (Verde Mar #69C0AF) -->
-                <div class="border-2 border-black rounded-md bg-white shadow-brutal flex flex-col justify-between overflow-hidden">
+                <div class="border-2 border-white rounded-md bg-black shadow-brutal flex flex-col justify-between overflow-hidden">
                     <div>
-                        <div class="bg-[#69C0AF] text-black px-5 py-3 border-b-2 border-black flex items-center justify-between">
+                        <div class="bg-[#69C0AF] text-black px-5 py-3 border-b-2 border-white flex items-center justify-between">
                             <span class="font-bold tracking-widest uppercase text-lg">02 / Lugar</span>
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                 <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
@@ -162,23 +200,23 @@
                             </svg>
                         </div>
                         <div class="p-6">
-                            <p class="text-sm font-medium uppercase tracking-widest text-neutral-500 mb-1">Cocina Casual</p>
+                            <p class="text-sm font-medium uppercase tracking-widest text-neutral-400 mb-1">Cocina Casual</p>
                             <h3 class="text-2xl font-bold uppercase tracking-wide mb-3">RESTAURANTE PROA</h3>
-                            <ul class="space-y-2 text-base font-light text-neutral-800">
+                            <ul class="space-y-2 text-base font-light text-neutral-300">
                                 <li class="flex items-start gap-2">
-                                    <span class="font-bold text-black">Dir:</span>
+                                    <span class="font-bold text-white">Dir:</span>
                                     <span>Diagonal 27 #49, Tunja, Boyacá</span>
                                 </li>
                                 <li class="flex items-start gap-2">
-                                    <span class="font-bold text-black">Tel:</span>
+                                    <span class="font-bold text-white">Tel:</span>
                                     <a href="tel:3195580015" class="underline hover:text-[#E6135a]">319 5580015</a>
                                 </li>
                             </ul>
                         </div>
                     </div>
                     <div class="px-6 pb-6">
-                        <a href="https://maps.app.goo.gl/qwFNuTmqcg6HwUwj7" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 bg-[#69C0AF] text-black font-bold uppercase tracking-widest border-2 border-black rounded-sm shadow-brutal-sm hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-none transition-all text-sm">
-                            Abrir en Google Maps
+                        <a href="https://maps.app.goo.gl/qwFNuTmqcg6HwUwj7" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 bg-[#69C0AF] text-black font-bold uppercase tracking-widest border-2 border-white rounded-sm shadow-brutal-sm hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-none transition-all text-sm">
+                            Google Maps
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                                 <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
                                 <polyline points="15 3 21 3 21 9"></polyline>
@@ -189,9 +227,9 @@
                 </div>
 
                 <!-- Tarjeta 3: MENÚ (Amarillo Vibrante #FDC415) -->
-                <div class="border-2 border-black rounded-md bg-white shadow-brutal flex flex-col justify-between overflow-hidden">
+                <div class="border-2 border-white rounded-md bg-black shadow-brutal flex flex-col justify-between overflow-hidden">
                     <div>
-                        <div class="bg-[#FDC415] text-black px-5 py-3 border-b-2 border-black flex items-center justify-between">
+                        <div class="bg-[#FDC415] text-black px-5 py-3 border-b-2 border-white flex items-center justify-between">
                             <span class="font-bold tracking-widest uppercase text-lg">03 / Menú</span>
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
@@ -201,16 +239,16 @@
                             </svg>
                         </div>
                         <div class="p-6">
-                            <p class="text-sm font-medium uppercase tracking-widest text-neutral-500 mb-1">Selección Previa</p>
-                            <h3 class="text-2xl font-bold uppercase tracking-wide mb-3">MENÚ PROA 2026</h3>
-                            <p class="text-base font-light text-neutral-700 leading-relaxed">
-                                Revisa el menú digital para elegir tu plato y bebida favoritos antes de confirmar tu asistencia abajo.
+                            <p class="text-sm font-medium uppercase tracking-widest text-neutral-400 mb-1">Selección Previa</p>
+                            <h3 class="text-2xl font-bold uppercase tracking-wide mb-3">MENÚ NOV 2026</h3>
+                            <p class="text-base font-light text-neutral-300 leading-relaxed">
+                                Revisa el menú digital de PROA Restaurante para elegir tu plato y bebida favoritos.
                             </p>
                         </div>
                     </div>
                     <div class="px-6 pb-6">
-                        <a href="https://drive.google.com/file/d/1IEdJQOdqVzqAYO2ymaX13RZTA3v4TBWH/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 bg-[#FDC415] text-black font-bold uppercase tracking-widest border-2 border-black rounded-sm shadow-brutal-sm hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-none transition-all text-sm">
-                            Ver Menú Completo (PDF)
+                        <a href="https://drive.google.com/file/d/1IEdJQOdqVzqAYO2ymaX13RZTA3v4TBWH/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 bg-[#FDC415] text-black font-bold uppercase tracking-widest border-2 border-white rounded-sm shadow-brutal-sm hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-none transition-all text-sm">
+                            Ver Menú (PDF)
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                                 <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
                                 <polyline points="15 3 21 3 21 9"></polyline>
@@ -219,10 +257,11 @@
                         </a>
                     </div>
                 </div>
-                  <!-- Tarjeta 4: TRANSMISIÓN EN VIVO (Negro + Acento Frambuesa) -->
-                <div class="border-2 border-black rounded-md bg-white shadow-brutal flex flex-col justify-between overflow-hidden">
+
+                <!-- Tarjeta 4: TRANSMISIÓN EN VIVO (Negro + Acento Frambuesa) -->
+                <div class="border-2 border-white rounded-md bg-black shadow-brutal flex flex-col justify-between overflow-hidden">
                     <div>
-                        <div class="bg-black text-white px-5 py-3 border-b-2 border-black flex items-center justify-between">
+                        <div class="bg-black text-white px-5 py-3 border-b-2 border-white flex items-center justify-between">
                             <span class="font-bold tracking-widest uppercase text-lg">04 / En Vivo</span>
                             <svg class="w-6 h-6 text-[#E6135a]" fill="currentColor" viewBox="0 0 24 24">
                                 <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
@@ -231,13 +270,13 @@
                         <div class="p-6">
                             <p class="text-sm font-medium uppercase tracking-widest text-[#E6135a] mb-1">Inicia: 2:45 p.m.</p>
                             <h3 class="text-2xl font-bold uppercase tracking-wide mb-3">YOUTUBE LIVE</h3>
-                            <p class="text-base font-light text-neutral-700 leading-relaxed">
-                                Para quienes quieran y puedan acompañarnos a la distancia en la ceremonia oficial de la Universidad de Boyacá.
+                            <p class="text-base font-light text-neutral-300 leading-relaxed">
+                                Para quienes quieran acompañarnos a la distancia en la ceremonia oficial de la Universidad de Boyacá.
                             </p>
                         </div>
                     </div>
                     <div class="px-6 pb-6">
-                        <a href="https://www.youtube.com/@universidaddeboyaca/streams" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 bg-black text-white font-bold uppercase tracking-widest border-2 border-black rounded-sm shadow-brutal-sm hover:bg-[#E6135a] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-none transition-all text-sm">
+                        <a href="https://www.youtube.com/@universidaddeboyaca" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 bg-black text-white font-bold uppercase tracking-widest border-2 border-white rounded-sm shadow-brutal-sm hover:bg-[#E6135a] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-none transition-all text-sm">
                             Ir al Canal
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                                 <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
@@ -251,149 +290,111 @@
             </div>
         </section>
 
-        <!-- Sección 2: Formulario Interactivo RSVP -->
-        <section id="rsvp" class="border-t-2 border-black bg-neutral-50 py-14 sm:py-20">
+        <!-- Sección 2: Formulario RSVP con Formspree -->
+        <section id="rsvp" class="border-t-2 border-white/10 bg-neutral-900 py-14 sm:py-20">
             <div class="max-w-3xl mx-auto px-4 sm:px-6">
                 
                 <div class="text-center mb-10">
-                    <span class="inline-block bg-black text-white px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] mb-3">RSVP &amp; MENÚ</span>
+                    <span class="inline-block bg-white text-black px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] mb-3">RSVP &amp; MENÚ</span>
                     <h2 class="text-4xl sm:text-5xl font-bold uppercase tracking-wide">Confirma tu Asistencia</h2>
-                    <p class="text-lg font-light text-neutral-700 mt-2">
-                        Déjanos tus datos y tu elección de plato y bebida de Restaurante PROA.
+                    <p class="text-lg font-light text-neutral-300 mt-2">
+                        Déjanos tus datos y tu elección de plato y bebida. Recibirás confirmación por email.
                     </p>
                 </div>
 
-                <!-- Contenedor del Formulario -->
-                <div id="rsvp-form-container" class="bg-white border-2 border-black rounded-md shadow-brutal-lg p-6 sm:p-10">
-                    <form id="rsvp-form" class="space-y-6" novalidate>
-                        
-                        <!-- Nombre Completo -->
-                        <div>
-                            <label for="guestName" class="block text-sm font-bold uppercase tracking-widest mb-2">
-                                Nombre Completo del Invitado <span class="text-[#E6135a]">*</span>
-                            </label>
-                            <input type="text" id="guestName" name="guestName" required
-                                placeholder="Ej. Laura Gómez"
-                                class="w-full px-4 py-3 border-2 border-black rounded-sm text-lg font-light focus:outline-none focus:ring-0 focus:border-[#E6135a] transition-colors bg-white">
-                            <p id="nameError" class="hidden text-[#E6135a] text-sm font-medium mt-1">Por favor ingresa tu nombre completo.</p>
-                        </div>
+                <!-- Formulario Formspree -->
+                <form class="contact-form rsvp-form" action="https://formspree.io/f/maqrznle" method="POST">
+                    <input type="hidden" name="_subject" value="Confirmación Grado - Sergio's Life">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off">
+                    <input type="hidden" name="_next" value="#gracias">
 
-                        <!-- Asistencia -->
-                        <div>
-                            <label class="block text-sm font-bold uppercase tracking-widest mb-2">
-                                ¿Asistirás al grado? <span class="text-[#E6135a]">*</span>
-                            </label>
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                                <label class="cursor-pointer">
-                                    <input type="radio" name="attendance" value="Sí, allí estaré" checked class="peer sr-only">
-                                    <div class="w-full px-4 py-3 border-2 border-black rounded-sm text-center font-semibold uppercase tracking-wider peer-checked:bg-[#69C0AF] peer-checked:shadow-brutal-sm transition-all">
-                                        Sí, allí estaré 🎉
-                                    </div>
-                                </label>
-                                <label class="cursor-pointer">
-                                    <input type="radio" name="attendance" value="No podré asistir" class="peer sr-only">
-                                    <div class="w-full px-4 py-3 border-2 border-black rounded-sm text-center font-semibold uppercase tracking-wider peer-checked:bg-black peer-checked:text-white peer-checked:shadow-brutal-sm transition-all">
-                                        No podré asistir
-                                    </div>
-                                </label>
-                            </div>
-                        </div>
+                    <div data-fs-success class="fs-success"></div>
+                    <div data-fs-error class="fs-error"></div>
 
-                        <!-- Campos de Menú (Se ocultan si elige "No podré asistir") -->
-                        <div id="menu-fields" class="space-y-6 transition-all">
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                                <!-- Plato elegido -->
-                                <div>
-                                    <label for="dishChoice" class="block text-sm font-bold uppercase tracking-widest mb-2">
-                                        Plato Elegido (PROA) <span class="text-[#E6135a]">*</span>
-                                    </label>
-                                    <input type="text" id="dishChoice" name="dishChoice" required
-                                        placeholder="Escribe el plato del menú"
-                                        class="w-full px-4 py-3 border-2 border-black rounded-sm text-lg font-light focus:outline-none focus:border-[#FDC415] transition-colors bg-white">
-                                    <p id="dishError" class="hidden text-[#E6135a] text-sm font-medium mt-1">Por favor indica tu plato elegido.</p>
+                    <!-- Nombre Completo -->
+                    <label>
+                        <span>Nombre Completo</span>
+                        <input type="text" name="name" required data-fs-field placeholder="Ej. Laura Gómez">
+                        <span data-fs-error="name"></span>
+                    </label>
+
+                    <!-- Email -->
+                    <label>
+                        <span>Email</span>
+                        <input type="email" name="email" required data-fs-field placeholder="Ej. laura@email.com">
+                        <span data-fs-error="email"></span>
+                    </label>
+
+                    <!-- Modalidad de Asistencia -->
+                    <label>
+                        <span>Modalidad de Asistencia</span>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4" role="radiogroup" aria-label="Modalidad de asistencia">
+                            <label class="cursor-pointer">
+                                <input type="radio" name="attendance" value="Presencial (Cena 7:30 PM - Restaurante PROA)" checked class="peer sr-only" required>
+                                <div class="w-full px-4 py-3 border-2 border-white/20 rounded-sm text-center font-semibold uppercase tracking-wider peer-checked:bg-[#69C0AF] peer-checked:border-[#69C0AF] peer-checked:shadow-brutal-sm transition-all">
+                                    Presencial (7:30 PM) 🎉
                                 </div>
-
-                                <!-- Bebida elegida -->
-                                <div>
-                                    <label for="drinkChoice" class="block text-sm font-bold uppercase tracking-widest mb-2">
-                                        Bebida Elegida (PROA) <span class="text-[#E6135a]">*</span>
-                                    </label>
-                                    <input type="text" id="drinkChoice" name="drinkChoice" required
-                                        placeholder="Escribe tu bebida del menú"
-                                        class="w-full px-4 py-3 border-2 border-black rounded-sm text-lg font-light focus:outline-none focus:border-[#69C0AF] transition-colors bg-white">
-                                    <p id="drinkError" class="hidden text-[#E6135a] text-sm font-medium mt-1">Por favor indica tu bebida elegida.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Notas adicionales -->
-                        <div>
-                            <label for="notes" class="block text-sm font-bold uppercase tracking-widest mb-2">
-                                Notas Adicionales / Restricciones Alimentarias <span class="text-neutral-400 font-normal">(Opcional)</span>
                             </label>
-                            <textarea id="notes" name="notes" rows="3"
-                                placeholder="Alergias, término de la carne, o algún mensaje para Sergio..."
-                                class="w-full px-4 py-3 border-2 border-black rounded-sm text-lg font-light focus:outline-none focus:border-[#E6135a] transition-colors bg-white resize-none"></textarea>
+                            <label class="cursor-pointer">
+                                <input type="radio" name="attendance" value="Online (YouTube Live 2:45 PM - U. de Boyacá)" class="peer sr-only">
+                                <div class="w-full px-4 py-3 border-2 border-white/20 rounded-sm text-center font-semibold uppercase tracking-wider peer-checked:bg-[#FDC415] peer-checked:border-[#FDC415] peer-checked:shadow-brutal-sm transition-all">
+                                    En vivo YouTube (2:45 PM)
+                                </div>
+                            </label>
                         </div>
+                        <span data-fs-error="attendance"></span>
+                    </label>
 
-                        <!-- Botón Enviar -->
-                        <button type="submit" class="w-full py-4 bg-black text-white text-xl font-bold uppercase tracking-widest border-2 border-black rounded-md shadow-brutal hover:bg-[#E6135a] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-brutal-sm transition-all">
-                            Confirmar y Guardar Registro
-                        </button>
-                    </form>
-                </div>
+                    <!-- Plato elegido (solo presencial) -->
+                    <div id="dish-field" class="rsvp-conditional">
+                        <label>
+                            <span>Plato Elegido (PROA) <span class="text-neutral-400 font-normal text-sm">(Solo modalidad presencial)</span></span>
+                            <input type="text" name="dishChoice" data-fs-field placeholder="Escribe el plato del menú">
+                            <span data-fs-error="dishChoice"></span>
+                        </label>
+                    </div>
 
-                <!-- Tarjeta de Confirmación (Oculta inicialmente) -->
-                <div id="confirmation-card" class="hidden bg-white border-2 border-black rounded-md shadow-brutal-lg overflow-hidden">
-                    <div class="bg-[#69C0AF] border-b-2 border-black px-6 py-4 flex items-center justify-between">
+                    <!-- Bebida elegida (solo presencial) -->
+                    <div id="drink-field" class="rsvp-conditional">
+                        <label>
+                            <span>Bebida Elegida (PROA) <span class="text-neutral-400 font-normal text-sm">(Solo modalidad presencial)</span></span>
+                            <input type="text" name="drinkChoice" data-fs-field placeholder="Escribe tu bebida del menú">
+                            <span data-fs-error="drinkChoice"></span>
+                        </label>
+                    </div>
+
+                    <!-- Notas adicionales -->
+                    <label>
+                        <span>Notas / Restricciones Alimentarias <span class="text-neutral-400 font-normal">(Opcional)</span></span>
+                        <textarea name="notes" rows="3" data-fs-field placeholder="Alergias, término de la carne, o algún mensaje para Sergio..."></textarea>
+                        <span data-fs-error="notes"></span>
+                    </label>
+
+                    <button type="submit" data-fs-submit-btn class="w-full sm:w-auto">
+                        Confirmar y Enviar
+                    </button>
+                    <p class="privacy-note">Al enviar este formulario, aceptás nuestra <a href="politica-de-privacidad.html" target="_blank" rel="noopener noreferrer">Política de Tratamiento de Datos</a>.</p>
+                </form>
+
+                <!-- Mensaje de éxito (oculto inicialmente) -->
+                <div id="gracias" class="hidden bg-black border-2 border-white rounded-md shadow-brutal-lg overflow-hidden mt-10">
+                    <div class="bg-[#69C0AF] border-b-2 border-white px-6 py-4 flex items-center justify-between">
                         <div class="flex items-center gap-3">
                             <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                                 <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
                                 <polyline points="22 4 12 14.01 9 11.01"></polyline>
                             </svg>
-                            <h3 class="text-2xl font-bold uppercase tracking-wider">¡Confirmación Guardada!</h3>
+                            <h3 class="text-2xl font-bold uppercase tracking-wider">¡Confirmación Enviada!</h3>
                         </div>
                     </div>
-
-                    <div class="p-6 sm:p-8 space-y-5">
-                        <p class="text-lg font-light text-neutral-700">
-                            Gracias por responder. Aquí tienes el resumen listo para copiar y enviar por WhatsApp:
+                    <div class="p-6 sm:p-8 space-y-5 text-center">
+                        <p class="text-lg font-light text-neutral-300">
+                            Gracias por confirmar. Revisa tu email para la confirmación oficial.
                         </p>
-
-                        <div id="confirmation-summary" class="bg-neutral-100 border-2 border-black p-5 rounded-sm space-y-2 text-lg">
-                            <!-- Contenido generado por JS -->
-                        </div>
-
-                        <!-- Mensaje de copiado -->
-                        <div id="copy-feedback" class="hidden bg-[#FDC415] border-2 border-black px-4 py-2 text-center font-bold uppercase tracking-widest text-sm rounded-sm">
-                            ¡Resumen copiado al portapapeles! Pégalo en WhatsApp.
-                        </div>
-
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-                            <button type="button" id="copy-btn" class="w-full py-3 px-4 bg-[#E6135a] text-white font-bold uppercase tracking-widest border-2 border-black rounded-sm shadow-brutal-sm hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-none transition-all flex items-center justify-center gap-2">
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-                                </svg>
-                                Copiar para WhatsApp
-                            </button>
-                            <button type="button" id="new-guest-btn" class="w-full py-3 px-4 bg-white text-black font-bold uppercase tracking-widest border-2 border-black rounded-sm shadow-brutal-sm hover:bg-[#FDC415] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-none transition-all">
-                                Registrar Otro Invitado
-                            </button>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Lista de Confirmaciones Guardadas (localStorage) -->
-                <div id="saved-list-section" class="hidden mt-12">
-                    <div class="flex items-center justify-between border-b-2 border-black pb-2 mb-5">
-                        <h3 class="text-2xl font-bold uppercase tracking-wider">Confirmaciones Guardadas</h3>
-                        <button type="button" id="clear-list-btn" class="text-xs font-bold uppercase tracking-widest text-[#E6135a] hover:underline">
-                            Limpiar lista
-                        </button>
-                    </div>
-                    <div id="saved-list-container" class="space-y-4">
-                        <!-- Items generados por JS -->
+                        <a href="#rsvp" class="inline-block px-6 py-3 bg-white text-black font-bold uppercase tracking-widest border-2 border-white rounded-sm shadow-brutal-sm hover:bg-[#FDC415] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-none transition-all">
+                            Registrar Otro Invitado
+                        </a>
                     </div>
                 </div>
 
@@ -402,242 +403,66 @@
 
     </main>
 
-    <!-- Footer Minimalista -->
-    <footer class="bg-black text-white mt-auto">
-        <!-- Barra Superior Tricolor -->
-        <div class="w-full h-2 flex">
-            <div class="w-1/3 h-full bg-[#E6135a]"></div>
-            <div class="w-1/3 h-full bg-[#69C0AF]"></div>
-            <div class="w-1/3 h-full bg-[#FDC415]"></div>
-        </div>
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
-            <div>
-                <p class="text-xl font-bold uppercase tracking-widest">Sergio's Life • Celebración de Grado</p>
-                <p class="text-sm font-light text-neutral-400 tracking-wider mt-1">Restaurante PROA — Tunja, Boyacá • 7:30 PM</p>
-            </div>
-            <div class="flex items-center gap-2">
-                <span class="w-3 h-3 rounded-full bg-[#E6135a]"></span>
-                <span class="w-3 h-3 rounded-full bg-[#69C0AF]"></span>
-                <span class="w-3 h-3 rounded-full bg-[#FDC415]"></span>
-            </div>
+    <!-- Footer Minimalista (estilo sitio principal) -->
+    <footer class="site-footer">
+        <p class="text-xl font-bold uppercase tracking-widest">Sergio's Life • Grado Sergio Andrés Acevedo</p>
+        <p class="text-sm font-light text-neutral-400 tracking-wider mt-1">Transmisión 2:45 PM • Cena Restaurante PROA 7:30 PM — Tunja, Boyacá</p>
+        <div class="footer-social mt-4">
+            <ul>
+                <li><a href="https://www.instagram.com/sergio.s_life_" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+                <li><a href="https://www.youtube.com/channel/UCgFbHfY98Y5TGWT6fQaTXIw" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></li>
+                <li><a href="https://www.linkedin.com/in/sergios-life/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+            </ul>
         </div>
     </footer>
 
-    <!-- Lógica JavaScript -->
+    <!-- Formspree JS -->
+    <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
     <script>
-        (function() {
-            const STORAGE_KEY = 'sergioslife_grado_rsvp';
-            const form = document.getElementById('rsvp-form');
-            const formContainer = document.getElementById('rsvp-form-container');
-            const confirmationCard = document.getElementById('confirmation-card');
-            const confirmationSummary = document.getElementById('confirmation-summary');
-            const menuFields = document.getElementById('menu-fields');
+        // Inicializar Formspree
+        window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
+        formspree('initForm', { formElement: '.rsvp-form', formId: 'maqrznle' });
+
+        // Mostrar/ocultar campos de menú según modalidad
+        document.addEventListener('DOMContentLoaded', function() {
             const attendanceRadios = document.querySelectorAll('input[name="attendance"]');
-            const dishInput = document.getElementById('dishChoice');
-            const drinkInput = document.getElementById('drinkChoice');
-            const guestNameInput = document.getElementById('guestName');
-            const notesInput = document.getElementById('notes');
-            const copyBtn = document.getElementById('copy-btn');
-            const copyFeedback = document.getElementById('copy-feedback');
-            const newGuestBtn = document.getElementById('new-guest-btn');
-            const savedListSection = document.getElementById('saved-list-section');
-            const savedListContainer = document.getElementById('saved-list-container');
-            const clearListBtn = document.getElementById('clear-list-btn');
+            const dishField = document.getElementById('dish-field');
+            const drinkField = document.getElementById('drink-field');
+            const dishInput = dishField.querySelector('input');
+            const drinkInput = drinkField.querySelector('input');
 
-            let currentSummaryText = '';
+            function toggleMenuFields() {
+                const selected = document.querySelector('input[name="attendance"]:checked');
+                if (selected && selected.value.includes('Presencial')) {
+                    dishField.classList.remove('hidden');
+                    drinkField.classList.remove('hidden');
+                    dishInput.setAttribute('required', 'required');
+                    drinkInput.setAttribute('required', 'required');
+                } else {
+                    dishField.classList.add('hidden');
+                    drinkField.classList.add('hidden');
+                    dishInput.removeAttribute('required');
+                    drinkInput.removeAttribute('required');
+                }
+            }
 
-            // Mostrar u ocultar campos de menú según la asistencia
             attendanceRadios.forEach(radio => {
-                radio.addEventListener('change', (e) => {
-                    if (e.target.value === 'No podré asistir') {
-                        menuFields.classList.add('hidden');
-                        dishInput.removeAttribute('required');
-                        drinkInput.removeAttribute('required');
-                    } else {
-                        menuFields.classList.remove('hidden');
-                        dishInput.setAttribute('required', 'required');
-                        drinkInput.setAttribute('required', 'required');
-                    }
-                });
+                radio.addEventListener('change', toggleMenuFields);
             });
 
-            // Cargar lista desde localStorage
-            function getSavedRSVPs() {
-                try {
-                    const data = localStorage.getItem(STORAGE_KEY);
-                    return data ? JSON.parse(data) : [];
-                } catch (e) {
-                    return [];
-                }
-            }
+            // Inicializar
+            toggleMenuFields();
 
-            // Renderizar lista de confirmaciones guardadas
-            function renderSavedList() {
-                const list = getSavedRSVPs();
-                if (list.length === 0) {
-                    savedListSection.classList.add('hidden');
-                    return;
-                }
+            // Manejar éxito de Formspree
+            const form = document.querySelector('.rsvp-form');
+            const successDiv = document.getElementById('gracias');
 
-                savedListSection.classList.remove('hidden');
-                savedListContainer.innerHTML = '';
-
-                list.forEach((item) => {
-                    const isAttending = item.attendance === 'Sí, allí estaré';
-                    const badgeColor = isAttending ? 'bg-[#69C0AF] text-black' : 'bg-black text-white';
-
-                    const card = document.createElement('div');
-                    card.className = 'bg-white border-2 border-black p-4 rounded-sm shadow-brutal-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3';
-                    card.innerHTML = `
-                        <div>
-                            <div class="flex items-center gap-2 flex-wrap">
-                                <span class="text-xl font-bold uppercase">${escapeHtml(item.name)}</span>
-                                <span class="text-xs font-bold uppercase tracking-wider px-2 py-0.5 border border-black ${badgeColor}">
-                                    ${escapeHtml(item.attendance)}
-                                </span>
-                            </div>
-                            ${isAttending ? `
-                                <p class="text-sm font-light text-neutral-800 mt-1">
-                                    <strong class="font-semibold">Plato:</strong> ${escapeHtml(item.dish)} &nbsp;|&nbsp;
-                                    <strong class="font-semibold">Bebida:</strong> ${escapeHtml(item.drink)}
-                                </p>
-                            ` : ''}
-                            ${item.notes ? `<p class="text-sm font-light italic text-neutral-600 mt-1">Nota: ${escapeHtml(item.notes)}</p>` : ''}
-                        </div>
-                        <span class="text-xs font-medium text-neutral-400 uppercase tracking-widest shrink-0">${escapeHtml(item.date)}</span>
-                    `;
-                    savedListContainer.appendChild(card);
-                });
-            }
-
-            // Escapar HTML para evitar inyección
-            function escapeHtml(str) {
-                const div = document.createElement('div');
-                div.textContent = str;
-                return div.innerHTML;
-            }
-
-            // Envío del formulario
-            form.addEventListener('submit', (e) => {
-                e.preventDefault();
-
-                const name = guestNameInput.value.trim();
-                const attendance = document.querySelector('input[name="attendance"]:checked').value;
-                const isAttending = attendance === 'Sí, allí estaré';
-                const dish = isAttending ? dishInput.value.trim() : 'N/A';
-                const drink = isAttending ? drinkInput.value.trim() : 'N/A';
-                const notes = notesInput.value.trim();
-
-                // Validación visual
-                let isValid = true;
-                const nameError = document.getElementById('nameError');
-                const dishError = document.getElementById('dishError');
-                const drinkError = document.getElementById('drinkError');
-
-                if (!name) {
-                    nameError.classList.remove('hidden');
-                    isValid = false;
-                } else {
-                    nameError.classList.add('hidden');
-                }
-
-                if (isAttending && !dish) {
-                    dishError.classList.remove('hidden');
-                    isValid = false;
-                } else {
-                    dishError.classList.add('hidden');
-                }
-
-                if (isAttending && !drink) {
-                    drinkError.classList.remove('hidden');
-                    isValid = false;
-                } else {
-                    drinkError.classList.add('hidden');
-                }
-
-                if (!isValid) return;
-
-                // Guardar en localStorage
-                const record = {
-                    name,
-                    attendance,
-                    dish,
-                    drink,
-                    notes,
-                    date: new Date().toLocaleDateString('es-CO', { day: '2-digit', month: 'short' })
-                };
-
-                const existing = getSavedRSVPs();
-                existing.unshift(record);
-                try {
-                    localStorage.setItem(STORAGE_KEY, JSON.stringify(existing));
-                } catch (err) {
-                    console.error('Error guardando en localStorage:', err);
-                }
-
-                // Texto listo para WhatsApp
-                currentSummaryText = `🎓 *CONFIRMACIÓN GRADO SERGIO'S LIFE*\n` +
-                    `👤 *Invitado:* ${name}\n` +
-                    `✅ *Asistencia:* ${attendance}\n` +
-                    (isAttending ? `🍽️ *Plato (PROA):* ${dish}\n🥤 *Bebida:* ${drink}\n` : '') +
-                    (notes ? `📝 *Notas:* ${notes}\n` : '') +
-                    `📍 Restaurante PROA — 7:30 PM`;
-
-                // Mostrar resumen en pantalla
-                confirmationSummary.innerHTML = `
-                    <p><strong class="uppercase tracking-wider">Invitado:</strong> ${escapeHtml(name)}</p>
-                    <p><strong class="uppercase tracking-wider">Asistencia:</strong> ${escapeHtml(attendance)}</p>
-                    ${isAttending ? `
-                        <p><strong class="uppercase tracking-wider">Plato Elegido:</strong> ${escapeHtml(dish)}</p>
-                        <p><strong class="uppercase tracking-wider">Bebida Elegida:</strong> ${escapeHtml(drink)}</p>
-                    ` : ''}
-                    ${notes ? `<p><strong class="uppercase tracking-wider">Notas:</strong> ${escapeHtml(notes)}</p>` : ''}
-                `;
-
-                formContainer.classList.add('hidden');
-                confirmationCard.classList.remove('hidden');
-                copyFeedback.classList.add('hidden');
-
-                renderSavedList();
-                confirmationCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            form.addEventListener('fs:success', function() {
+                form.classList.add('hidden');
+                successDiv.classList.remove('hidden');
+                successDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
             });
-
-            // Copiar al portapapeles usando document.execCommand('copy')
-            copyBtn.addEventListener('click', () => {
-                const textarea = document.createElement('textarea');
-                textarea.value = currentSummaryText;
-                textarea.style.position = 'fixed';
-                textarea.style.opacity = '0';
-                document.body.appendChild(textarea);
-                textarea.select();
-                try {
-                    document.execCommand('copy');
-                    copyFeedback.classList.remove('hidden');
-                } catch (err) {
-                    console.error('Error al copiar:', err);
-                }
-                document.body.removeChild(textarea);
-            });
-
-            // Registrar otro invitado
-            newGuestBtn.addEventListener('click', () => {
-                form.reset();
-                menuFields.classList.remove('hidden');
-                dishInput.setAttribute('required', 'required');
-                drinkInput.setAttribute('required', 'required');
-                confirmationCard.classList.add('hidden');
-                formContainer.classList.remove('hidden');
-            });
-
-            // Limpiar lista guardada
-            clearListBtn.addEventListener('click', () => {
-                localStorage.removeItem(STORAGE_KEY);
-                renderSavedList();
-            });
-
-            // Inicializar lista al cargar
-            renderSavedList();
-        })();
+        });
     </script>
 </body>
 </html>
